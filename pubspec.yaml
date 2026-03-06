@@ -1,0 +1,43 @@
+name: indoor_app_ui
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  firebase_core: ^2.27.0
+  firebase_auth: ^4.19.0
+  cloud_firestore: ^4.17.0
+  shared_preferences: ^2.3.2
+  cupertino_icons: ^1.0.8
+
+  # Navigation
+  go_router: ^14.2.7
+
+  # State management
+  provider: ^6.1.2
+
+  # UI components
+  flutter_svg: ^2.0.10+1
+
+  # Maps and location
+  flutter_map: ^7.0.2
+  latlong2: ^0.9.1
+
+  # HTTP requests
+  http: ^1.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/floor_plan.png
